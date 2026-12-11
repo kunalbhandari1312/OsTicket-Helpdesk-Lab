@@ -1,4 +1,4 @@
-# osTicket Helpdesk Lab
+# OsTicket Helpdesk Lab
 
 A hands-on lab that builds a working IT helpdesk ticketing system with osTicket, then runs it the way an L1 support team would: tickets logged, categorized, prioritized, worked, escalated to L2 and measured against SLAs.
 
