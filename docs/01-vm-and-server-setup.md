@@ -9,11 +9,11 @@ A small Ubuntu Server virtual machine that will host osTicket.
 | Setting | Value |
 |---|---|
 | Software | VirtualBox |
-| OS | Ubuntu Server, current LTS release (download the ISO from ubuntu.com) |
-| RAM | 2 GB (4 GB is more comfortable) |
+| OS | Ubuntu Server, current LTS release |
+| RAM | 2 GB |
 | CPU | 2 cores |
 | Disk | 20 GB, dynamically allocated |
-| Network | Bridged adapter, or NAT with a port forward from host port 8080 to guest port 80 |
+| Network | Bridged adapter |
 
 ## Steps
 
