@@ -27,14 +27,14 @@ A small Ubuntu Server virtual machine that will host osTicket.
    ```
    ip a
    ```
-5. Take a VirtualBox snapshot named `clean-ubuntu`. If a later step breaks, you can return to this point.
+5. Take a VirtualBox snapshot named `Snapshot 1`. If a later step breaks, you can return to this point.
 
 ## Evidence to capture
 
 - VirtualBox settings screen for the VM (name, RAM, CPU, disk, network)
 - Ubuntu login screen or `ip a` output (hide anything private)
 
-Save screenshots in `assets/screenshots/01-vm-setup/`.
+![Save screenshots in](../../assets/screenshots/01-vm-setup/)
 
 ## Alternative
 
