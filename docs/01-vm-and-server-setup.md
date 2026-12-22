@@ -34,7 +34,7 @@ A small Ubuntu Server virtual machine that will host osTicket.
 - VirtualBox settings screen for the VM (name, RAM, CPU, disk, network)
 - Ubuntu login screen or `ip a` output (hide anything private)
 
-![Save screenshots in](../../assets/screenshots/01-vm-setup/)
+[Save screenshots in](../assets/screenshots/01-vm-setup/)
 
 ## Alternative
 
