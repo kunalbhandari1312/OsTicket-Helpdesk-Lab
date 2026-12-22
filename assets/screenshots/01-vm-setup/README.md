@@ -1,1 +1,0 @@
-vm setup and installation
