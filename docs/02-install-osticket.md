@@ -33,9 +33,9 @@ Fill in the versions from aaPanel's **App Store > Installed** list and from the 
    - Password: a strong password of your own. Do not put it in this repo.
    - Charset: `utf8mb4`
 
-![aaPanel website list with the osTicket site](../assets/screenshots/02-install/01-aapanel-website-list.png)
+![aaPanel website list with the osTicket site](../assets/screenshots/02-install/04-aapanel-website-list.png)
 
-![aaPanel database list with the osticket database](../assets/screenshots/02-install/02-aapanel-database-list.png)
+![aaPanel database list with the osticket database](../assets/screenshots/02-install/05-aapanel-database-list.png)
 
 ## Download and place osTicket
 
