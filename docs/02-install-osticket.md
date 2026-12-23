@@ -10,11 +10,11 @@ In this lab the web stack (web server, database and PHP) is managed with **aaPan
 |---|---|
 | Server OS | Ubuntu Server `<version>` |
 | aaPanel | `<version>` |
-| Web server | `<Nginx or Apache>` |
-| PHP | `<version>` |
-| Database | `<MySQL or MariaDB, version>` |
+| Web server | `<Apache 2.4.71>` |
+| PHP | `<8.2>` |
+| Database | `<MariaDB, version>` |
 | osTicket | `<version>` |
-| Site root | `/www/wwwroot/<site>` |
+| Site root | `/www/wwwroot/<192.168.29.57>` |
 
 Fill in the versions from aaPanel's **App Store > Installed** list and from the osTicket **Information** page shown in the "Check the result" section.
 
