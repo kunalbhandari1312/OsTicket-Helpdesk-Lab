@@ -8,12 +8,12 @@ In this lab the web stack (web server, database and PHP) is managed with **aaPan
 
 | Item | Value |
 |---|---|
-| Server OS | Ubuntu Server `<version>` |
-| aaPanel | `<version>` |
+| Server OS | Ubuntu Server `<26.04.1 LTS>` |
+| aaPanel | `<8.0.8>` |
 | Web server | `<Apache 2.4.71>` |
 | PHP | `<8.2>` |
-| Database | `<MariaDB, version>` |
-| osTicket | `<version>` |
+| Database | `<MariaDB, 11.8.6>` |
+| osTicket | `<v1.18.5>` |
 | Site root | `/www/wwwroot/<192.168.29.57>` |
 
 Fill in the versions from aaPanel's **App Store > Installed** list and from the osTicket **Information** page shown in the "Check the result" section.
