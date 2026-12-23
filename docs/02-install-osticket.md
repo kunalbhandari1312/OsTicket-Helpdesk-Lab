@@ -21,21 +21,26 @@ Fill in the versions from aaPanel's **App Store > Installed** list and from the 
 ## Install the web stack with aaPanel
 
 1. Log in to aaPanel and open **App Store**.
+   ![aaPanel login status ](../assets/screenshots/02-install/02-aapanel-home-status.png)
+
 2. Install a web server, a database server and the PHP version that the current osTicket release asks for.
+   ![aaPanel installed software list ](../assets/screenshots/02-install/03-aapanel-installed-software.png)
+
 3. If the osTicket installer later reports a missing PHP extension (for example IMAP for fetching email), open **App Store**, find the PHP version, go to **Settings > Install extensions**, install the extension and restart PHP from the same page.
+   ![](../assets/screenshots/02-install/01-php-version.png)
 
 ## Create the website and the database
 
 1. In aaPanel open **Website > Add site**. Use the server IP address (or a lab domain) as the site name and select the PHP version you installed.
 2. Create the database in the same dialog, or under **Database > Add database**:
    - Database name: `osticket`
-   - Username: `osticket_user`
+   - Username: `osticket`
    - Password: a strong password of your own. Do not put it in this repo.
    - Charset: `utf8mb4`
 
-![aaPanel website list with the osTicket site](../assets/screenshots/02-install/04-aapanel-website-list.png)
+   ![aaPanel website list with the osTicket site](../assets/screenshots/02-install/04-aapanel-website-list.png)
 
-![aaPanel database list with the osticket database](../assets/screenshots/02-install/05-aapanel-database-list.png)
+   ![aaPanel database list with the osticket database](../assets/screenshots/02-install/05-aapanel-database-list.png)
 
 ## Download and place osTicket
 
@@ -85,9 +90,9 @@ sudo chmod 0444 /www/wwwroot/<site>/include/ost-config.php
 
 The first command removes the setup folder. The second removes write access from the config file, as the installer asks.
 
-![Site files in aaPanel: the setup folder is gone](../assets/screenshots/02-install/03-site-files-setup-removed.png)
+![Site files in aaPanel: the setup folder is gone](../assets/screenshots/02-install/06-site-files-setup-removed.png)
 
-![Config file permission set to read-only](../assets/screenshots/02-install/04-config-file-permission.png)
+![Config file permission set to read-only](../assets/screenshots/02-install/07-config-file-permission.png)
 
 ## Check the result
 
