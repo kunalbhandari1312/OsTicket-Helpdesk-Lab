@@ -122,15 +122,15 @@ Screenshots are saved in `assets/screenshots/02-install/`.
 
 | File | What it shows |
 |---|---|
-| `01-aapanel-website-list.png` | aaPanel > Website. The osTicket site is listed. |
-| `02-aapanel-database-list.png` | aaPanel > Database. The `osticket` database is listed, no password shown. |
-| `03-site-files-setup-removed.png` | aaPanel > Files, site root. The `setup/` folder is gone and `include/` is present. |
-| `04-config-file-permission.png` | Right-click `include/ost-config.php` > Permission. Shows 444 (read-only). |
-| `05-customer-portal-home.png` | The Support Center page of the user portal. |
-| `06-staff-dashboard.png` | The Dashboard after logging in at `/scp/`. |
-| `07-admin-system-information.png` | Admin Panel > Dashboard > Information. The osTicket and PHP versions used in the lab environment table. |
+| `04-aapanel-website-list.png` | aaPanel > Website. The osTicket site is listed. |
+| `05-aapanel-database-list.png` | aaPanel > Database. The `osticket` database is listed, no password shown. |
+| `06-site-files-setup-removed.png` | aaPanel > Files, site root. The `setup/` folder is gone and `include/` is present. |
+| `07-config-file-permission.png` | Right-click `include/ost-config.php` > Permission. Shows 444 (read-only). |
 | `08-setup-requirements-check.png` | Installer requirements page, all green (temporary demo site). |
 | `09-setup-form-filled.png` | Installer form filled in, passwords blurred, lab email addresses (temporary demo site). |
 | `10-install-success.png` | Installation completed page (temporary demo site). |
+| `11-customer-portal-home.png` | The Support Center page of the user portal. |
+| `12-staff-dashboard.png` | The Dashboard after logging in at `/scp/`. |
+| `13-admin-system-information.png` | Admin Panel > Dashboard > Information. The osTicket and PHP versions used in the lab environment table. |
 
 The aaPanel login address contains a private security path and the panel has its own credentials. Neither appears in any screenshot, and no password is stored in this repo.
