@@ -68,9 +68,9 @@ Fill in the versions from aaPanel's **App Store > Installed** list and from the 
 
 ## Run the web installer
 
-1. Open `http://<site>/setup/` in a browser.
+1. Open `http://<demo.lab.local>/setup/` in a browser.
 2. Read the requirement check and fix anything marked missing.
-3. Enter the helpdesk name, a default email address (a lab address such as `helpdesk@lab.local`), the admin account details and the database details from above (database host `localhost`).
+3. Enter the helpdesk name, a default email address (a lab address such as `admin@lab.local`), the admin account details and the database details from above (database host `localhost`).
 4. Finish the install.
 
 > **Note:** The installer removes itself from use once the install is finished, so these three screenshots were taken on a second, temporary site (`demo.lab.local`) set up the same way. The temporary site and its database were deleted afterwards.
