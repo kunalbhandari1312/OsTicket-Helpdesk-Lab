@@ -34,7 +34,7 @@ osTicket ships with the priorities Low, Normal, High and Emergency. Create an SL
 | Emergency | 1 hour | Many users down or a critical service is unavailable |
 | High | 4 hours | One user cannot work at all |
 | Normal | 24 hours | Issue with a workaround available |
-| Low | 72 hours | Question or minor request |
+| Low | 48 hours | Question or minor request |
 
 Tickets that pass their SLA time are flagged as overdue, which is what the breach exercise uses.
 
