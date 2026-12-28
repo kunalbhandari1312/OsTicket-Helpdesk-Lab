@@ -65,14 +65,14 @@ Tickets that pass their SLA time are flagged as overdue, which is what the breac
 
 ## Knowledge base on the customer portal
 
-The knowledge base is also visible to end users on the customer portal, so they can look for a fix before they open a ticket and are grouped into categories (
+The knowledge base is also visible to end users on the customer portal, so they can look for a fix before they open a ticket and are grouped into categories 
 
-|---|---|
-| Password and Access | Password resets, account locks, permissions |
-| Hardware | Laptops, monitors, printers, peripherals |
-| Software | Application errors, installs, updates |
-| Network and VPN | Wi-Fi, VPN, no internet |
-| Email | Outlook, mailbox, attachments |).
+| Categories | 
+|---|
+| Hardware issues | 
+| Software issues | 
+| Network and Connectivity issues | 
+| Email related query | 
 
   ![Knowledge base page on the customer portal](../assets/screenshots/03-configuration/10-kb-portal-view.png)
 
