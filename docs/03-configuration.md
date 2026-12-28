@@ -26,7 +26,7 @@ Create a help topic for each category so tickets are categorized when they are c
 | Service Request | New account, new software, access requests |
 
   ![Help topics list ](../assets/screenshots/03-configuration/02-help-topics-list.png)
-  ![Help topics edit list ](../assets/screenshots/03-configuration/02-help-topic-edit.png) 
+  ![Help topics edit list ](../assets/screenshots/03-configuration/03-help-topic-edit.png) 
 
 Route each topic to L1 Support by default.
 
