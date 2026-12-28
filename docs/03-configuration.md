@@ -41,6 +41,8 @@ osTicket ships with the priorities Low, Normal, High and Emergency. Create an SL
 | Normal | 24 hours | Issue with a workaround available |
 | Low | 48 hours | Question or minor request |
 
+  ![SLA plans list ](../assets/screenshots/03-configuration/04-sla-plans-list.png) 
+
 Tickets that pass their SLA time are flagged as overdue, which is what the breach exercise uses.
 
 ## Agents and roles
