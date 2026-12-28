@@ -25,6 +25,9 @@ Create a help topic for each category so tickets are categorized when they are c
 | Email | Outlook, mailbox, attachments |
 | Service Request | New account, new software, access requests |
 
+  ![Help topics list ](../assets/screenshots/03-configuration/02-help-topics-list.png)
+  ![Help topics edit list ](../assets/screenshots/03-configuration/02-help-topic-edit.png) 
+
 Route each topic to L1 Support by default.
 
 ## Priorities and SLA plans
