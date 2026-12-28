@@ -10,6 +10,8 @@ Everything here is done in the staff panel under **Admin Panel**. Menu names can
 | L2 Support | Handles escalated issues |
 | Network | Network and connectivity issues |
 
+   ![Departments list ](../assets/screenshots/03-configuration/01-departments-list.png)
+
 ## Help topics
 
 Create a help topic for each category so tickets are categorized when they are created.
