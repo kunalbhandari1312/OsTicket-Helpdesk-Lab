@@ -65,6 +65,8 @@ Take ticket 20. As the L1 agent, add a note using the [handoff note template](..
 ## Evidence to capture
 
 - The ticket queue showing a mix of priorities and statuses
+  ![Ticket queue](../assets/screenshots/04-ticket-exercises/15-ticket-queue-mix.png)
+
 - One ticket with its internal notes and reply thread
 - The overdue ticket
 - The escalated ticket as seen by L2
