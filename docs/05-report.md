@@ -35,7 +35,10 @@ After working all 20 tickets, fill in this report with the real numbers from you
 
 ## What I learned
 
-- [Write 3 to 5 sentences in your own words: what was hardest, what you would change in the SLA plan, which tickets were best handled with a knowledge base article.]
+- I practised managing tickets from creation to closure as an L1 agent.
+- Triggering an SLA breach showed me how the grace period and cron affect the Overdue flag.
+- For the network outage, a clear handoff note gave L2 the context without asking the user again.
+- Next time I would write shorter replies to users and keep detailed steps in knowledge base articles.
 
 ## Notes
 
