@@ -9,7 +9,7 @@ After working all 20 tickets, fill in this report with the real numbers from you
 | Tickets created | 20 |
 | Tickets resolved | 20 |
 | Tickets closed | 20 |
-| Tickets escalated to L2 | 2 |
+| Tickets escalated to L2 | 1 |
 | Tickets that breached SLA | 2 |
 | SLA met (percent) | 90 |
 
