@@ -14,15 +14,15 @@ A hands-on lab that builds a working IT helpdesk ticketing system with osTicket,
 
 ## Progress checklist
 
-- [ ] Server VM created
-- [ ] osTicket installed and the setup folder removed
-- [ ] Departments, help topics, priorities and SLA plans configured
-- [ ] L1 and L2 agent accounts created with different permissions
-- [ ] 5 or more knowledge base articles added
-- [ ] 20 mock tickets worked to closure
-- [ ] One SLA breach demonstrated
-- [ ] One L2 escalation demonstrated with a handoff note
-- [ ] Report completed with real numbers
+- [🗹] Server VM created
+- [🗹] osTicket installed and the setup folder removed
+- [🗹] Departments, help topics, priorities and SLA plans configured
+- [🗹] L1 and L2 agent accounts created with different permissions
+- [🗹] 5 or more knowledge base articles added
+- [🗹] 20 mock tickets worked to closure
+- [🗹] One SLA breach demonstrated
+- [🗹] One L2 escalation demonstrated with a handoff note
+- [🗹] Report completed with real numbers
 
 ## Documents
 
