@@ -5,7 +5,7 @@ Create the 20 tickets below as users (using the user portal or by creating ticke
 ## Lifecycle to follow
 
 ```
-Open -> Assigned -> In progress -> Resolved -> Closed
+Open -> Assigned -> Resolved -> Closed
 ```
 
 For each ticket: check the category and priority, add a clear internal note, reply to the user, resolve, then close.
@@ -35,15 +35,32 @@ For each ticket: check the category and priority, add a clear internal note, rep
 | 19 | Incident | Suspicious phishing email reported | Email | High |
 | 20 | Incident | Whole floor has no network | Network and VPN | Emergency |
 
+## Ticket walkthrough
+
+  ![User creates a ticket](../assets/screenshots/04-ticket-exercises/01-ticket-create-portal.png)
+  ![Ticket created confirmation](../assets/screenshots/04-ticket-exercises/02-ticket-created-confirmation.png)
+  ![Staff ticket queue](../assets/screenshots/04-ticket-exercises/03-staff-ticket-queue.png)
+  ![Ticket details and SLA](../assets/screenshots/04-ticket-exercises/04-ticket-details-sla.png)
+  ![Internal note](../assets/screenshots/04-ticket-exercises/05-ticket-internal-note.png)
+  ![Reply to user](../assets/screenshots/04-ticket-exercises/06-ticket-reply-to-user.png)
+  ![Ticket closed](../assets/screenshots/04-ticket-exercises/07-ticket-closed.png)
+  ![Closed tickets list](../assets/screenshots/04-ticket-exercises/08-ticket-closed.png)
+
 ## Required demonstrations
 
 ### SLA breach
 
-Create a ticket with a very short SLA (or leave one open past its SLA time) and capture the **Overdue** flag in the queue.
+Created a ticket with a very short SLA (or leave one open past its SLA time) and capture the **Overdue** flag in the queue.
+  ![Ticket flagged overdue](../assets/screenshots/04-ticket-exercises/09-ticket-overdue-edit.png)
+  ![Overdue queue](../assets/screenshots/04-ticket-exercises/10-overdue-queue.png)
 
 ### Escalation to L2
 
-Take tickets 16 or 20. As the L1 agent, add a note using the [handoff note template](../templates/handoff-note.md) and transfer the ticket to L2 or Network. Log in as the L2 agent and show the ticket arriving with the context.
+Take ticket 20. As the L1 agent, add a note using the [handoff note template](../templates/handoff-note.md) and transfer the ticket to L2 or Network. Log in as the L2 agent and show the ticket arriving with the context.
+  ![Handoff note](../assets/screenshots/04-ticket-exercises/11-ticket-handoff-note.png)
+  ![Transfer to L2](../assets/screenshots/04-ticket-exercises/12-ticket-transfer-to-l2.png)
+  ![L2 view with context](../assets/screenshots/04-ticket-exercises/13-l2-queue-view.png)
+  ![L2 resolution](../assets/screenshots/04-ticket-exercises/14-ticket-l2-resolution.png)
 
 ## Evidence to capture
 
@@ -52,4 +69,4 @@ Take tickets 16 or 20. As the L1 agent, add a note using the [handoff note templ
 - The overdue ticket
 - The escalated ticket as seen by L2
 
-Save screenshots in `assets/screenshots/04-exercises/`.
+Save screenshots in `assets/screenshots/04-ticket-exercises/`.
