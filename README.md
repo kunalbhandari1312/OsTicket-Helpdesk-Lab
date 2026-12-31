@@ -54,7 +54,17 @@ osticket-helpdesk-lab/
 
 ## Lab environment
 
-TODO: add your setup here: host OS, VirtualBox version, Ubuntu Server version, osTicket version and PHP version you installed.
+Host machine: [Device name LAPTOP-47JRTLLM], [Processor Intel(R) Celeron(R) N4020 CPU @ 1.10GHz 1.10 GHz], [Installed RAM 4.00 GB], [Windows 11 version 22H2]
+
+Virtualization: Oracle VirtualBox [Version 7.2.8 r173730(Qt6.8.0)]
+
+Virtual machines:
+
+
+
+Articles tested on:
+
+["Ticketing System VM"]
 
 ## Author
 
