@@ -58,9 +58,7 @@ Host machine: [Device name LAPTOP-47JRTLLM], [Processor Intel(R) Celeron(R) N402
 
 Virtualization: Oracle VirtualBox [Version 7.2.8 r173730(Qt6.8.0)]
 
-Virtual machines:
-
-Ubuntu 26.04.1 LTS (GNU/Linux 7.0.0-48-generic x86_64)
+Virtual machines: Ubuntu 26.04.1 LTS (GNU/Linux 7.0.0-48-generic x86_64)
 
 Articles tested on: ["Ticketing System VM"]
 
