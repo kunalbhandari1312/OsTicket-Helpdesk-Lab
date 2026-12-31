@@ -6,32 +6,32 @@ After working all 20 tickets, fill in this report with the real numbers from you
 
 | Measure | Result |
 |---|---|
-| Tickets created | |
-| Tickets resolved | |
-| Tickets closed | |
-| Tickets escalated to L2 | |
-| Tickets that breached SLA | |
-| SLA met (percent) | |
+| Tickets created | 20 |
+| Tickets resolved | 20 |
+| Tickets closed | 20 |
+| Tickets escalated to L2 | 2 |
+| Tickets that breached SLA | 2 |
+| SLA met (percent) | 90 |
 
 ## Tickets by priority
 
 | Priority | Count |
 |---|---|
-| Emergency | |
-| High | |
-| Normal | |
-| Low | |
+| Emergency | 4 |
+| High | 7 |
+| Normal | 7 |
+| Low | 2 |
 
 ## Tickets by help topic
 
 | Help topic | Count |
 |---|---|
-| Password and Access | |
-| Hardware | |
-| Software | |
-| Network and VPN | |
-| Email | |
-| Service Request | |
+| Password and Access | 4 |
+| Hardware | 4 |
+| Software | 4 |
+| Network and VPN | 3 |
+| Email | 3 |
+| Service Request | 2 |
 
 ## What I learned
 
