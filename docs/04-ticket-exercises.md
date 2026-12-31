@@ -44,7 +44,7 @@ For each ticket: check the category and priority, add a clear internal note, rep
   ![Internal note](../assets/screenshots/04-ticket-exercises/05-ticket-internal-note.png)
   ![Reply to user](../assets/screenshots/04-ticket-exercises/06-ticket-reply-to-user.png)
   ![Ticket closed](../assets/screenshots/04-ticket-exercises/07-ticket-closed.png)
-  ![Closed tickets list](../assets/screenshots/04-ticket-exercises/08-ticket-closed.png)
+  ![Closed tickets list](../assets/screenshots/04-ticket-exercises/08-tickets-closed-20.png)
 
 ## Required demonstrations
 
