@@ -106,7 +106,7 @@ The first command removes the setup folder. The second removes write access from
 
 ![Admin Panel information page with the versions](../assets/screenshots/02-install/13-admin-system-information.png)
 
-Take a snapshot named `osticket-installed`.
+Take a snapshot named `snapshot 1`.
 
 ## If something goes wrong
 
