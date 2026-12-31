@@ -100,11 +100,11 @@ The first command removes the setup folder. The second removes write access from
 - Staff panel: `http://<site>/scp/`
 - Versions: after logging in, open **Admin Panel > Dashboard > Information** to see the osTicket, PHP and database versions.
 
-![User portal home page](../assets/screenshots/02-install/05-customer-portal-home.png)
+![User portal home page](../assets/screenshots/02-install/11-customer-portal-home.png)
 
-![Staff panel dashboard after login](../assets/screenshots/02-install/06-staff-dashboard.png)
+![Staff panel dashboard after login](../assets/screenshots/02-install/12-staff-dashboard.png)
 
-![Admin Panel information page with the versions](../assets/screenshots/02-install/07-admin-system-information.png)
+![Admin Panel information page with the versions](../assets/screenshots/02-install/13-admin-system-information.png)
 
 Take a snapshot named `osticket-installed`.
 
